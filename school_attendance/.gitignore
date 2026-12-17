@@ -1,0 +1,5 @@
+
+data/
+attendance.db*
+__pycache__/
+models/face_recognition_sface_2021dec.onnx
